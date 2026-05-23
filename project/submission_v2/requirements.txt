@@ -1,0 +1,6 @@
+# Runtime deps are numpy + sentence-transformers, both already in the platform
+# base image (the organizers' own NCF / LLM-judge starter examples import
+# sentence_transformers and torch). Runtime pip install is disabled by default,
+# so do NOT rely on this file installing anything. torch_measure is used
+# OFFLINE ONLY (train_v2.py); the item-MLP + IRT link are re-implemented in
+# numpy in featurelib_v2.py, so the sandbox never imports torch_measure.

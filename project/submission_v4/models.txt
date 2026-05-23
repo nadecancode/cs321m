@@ -1,0 +1,4 @@
+# No HuggingFace models are loaded at runtime. The baseline ships its entire
+# fitted state in baseline_params.json (a few hundred KB), so there is nothing
+# for the platform to pre-fetch. Leave this file empty (but present) for the
+# baseline submission.

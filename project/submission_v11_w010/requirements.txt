@@ -1,0 +1,1 @@
+# Pure stdlib (hashlib/math/json/re). No models.txt, no torch/network.

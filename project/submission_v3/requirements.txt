@@ -1,0 +1,6 @@
+# Runtime dep: numpy ONLY (already in the platform base image — the spec's own
+# NCF / k-means starter examples import numpy). NO models.txt, NO torch /
+# transformers / sentence-transformers, NO network. This is deliberately the
+# same dependency profile as v1, which ran cleanly on the platform and scored
+# -0.67 (v2's models.txt + sentence-transformers stalled at "Preparing").
+# Runtime pip install is disabled by default; do not rely on this file.

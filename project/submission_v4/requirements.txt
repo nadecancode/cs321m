@@ -1,0 +1,4 @@
+# No runtime dependencies. model.py / labeling.py / featurelib.py are pure
+# stdlib by design, so this baseline runs even when the platform disables
+# runtime package installation (the documented default). Do not add deps here
+# without confirming the sandbox installs them.
